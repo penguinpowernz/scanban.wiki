@@ -25,7 +25,7 @@ patterns = [
 threshold = 0
 bantime = 24
 patterns = [
-  "/\+CSCOE\+/",
+  "/\\+CSCOE\\+/",
   "/remote/login",
   "/kube-system/daemonsets/",
   "/api/sonicos/auth",
