@@ -20,6 +20,7 @@ iptables -I INPUT 1 -m mark --mark $MARK -j BLACKLIST
 If you want to use `ipset`, which is greatly recommended, take this step to create the scanban IP set and configure it to be tarpitted:
 
 ```sh
+MARK=8
 ipset create scanban hash:ip
 iptables -t raw -A PREROUTING -m set --match-set scanban src -j MARK --set-mark $MARK
 ```
@@ -34,4 +35,19 @@ tarpit = "ip set add scanban $ip"
 untarpit = "ip set del scanban $ip"
 ```
 
-## Blocking 
+## Normal blocking
+
+We can use just normal blocking instead of a tarpit using ipset to be more efficient:
+
+```sh
+ip set create scanban hash:ip
+iptables -A INPUT -m set --match-set scanban src -j DROP
+```
+
+Now you can use the ipset in the actions section of the `scanban.toml`:
+
+```toml
+[actions]
+ipsetblock = "ipset add scanban $ip"
+ipsetunblock = "ipset del scanban $ip"
+```
