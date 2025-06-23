@@ -10,7 +10,7 @@ files = [
 threshold = 1
 bantime = 24
 patterns = [
-  "\\.php\\" for",
+  "\\.php\" for",
   "\\.pl\\" for",
   "\\.aspx\\" for",
   "\\.cgi\\" for",
