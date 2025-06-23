@@ -5,3 +5,4 @@ This wiki is a work in progress but I strongly believe in including batteries wi
 - [[Configuration Strategies]]
 - [[Block HTTP scanbots]]
 - [[Use UFW logs as a tripwire]]
+- [[Block SSH brute forcers]]
