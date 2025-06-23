@@ -3,6 +3,7 @@ Welcome to the scanban wiki!
 This wiki is a work in progress but I strongly believe in including batteries with security products so this is my effort to do that, with the goal of including these in the Debian package.
 
 - [[Configuration Strategies]]
+- [[BYO un/banning]]
 
 ## Rulesets
 
@@ -11,10 +12,3 @@ These are some rulesets that can be used to get some blocking of malicious actor
 - [[Block HTTP scanbots]]
 - [[Use UFW logs as a tripwire]]
 - [[Block SSH brute forcers]]
-
-## Extending
-
-You might not like the built in method for un/banning so these methods can help you to build or bring your own tool to do this.
-
-- [[Bring your own un/ban tool using TCP]]
-- [[Bring your own un/ban tool using UDS]]
