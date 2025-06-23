@@ -11,9 +11,9 @@ threshold = 1
 bantime = 24
 patterns = [
   "\\.php\" for",
-  "\\.pl\\" for",
-  "\\.aspx\\" for",
-  "\\.cgi\\" for",
+  "\\.pl\" for",
+  "\\.aspx\" for",
+  "\\.cgi\" for",
   "XDEBUG_SESSION_START=phpstorm",
   "/cgi-bin/",
   "/phpMyAdmin/",
