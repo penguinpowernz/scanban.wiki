@@ -4,7 +4,7 @@ This allows to block scan bots that try to exploit your HTTP endpoints.  You cou
 files = [
   "/var/log/nginx/access.log",
   "/var/log/apache/access.log",
-  "docker://myrailsapp"
+  #"docker://myrailsapp"
 ]
 
 # ban clear secret file access
