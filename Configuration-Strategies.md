@@ -1,4 +1,4 @@
-This page covers the methods you may configure on your system to help scanban work better, but that are outside of the scope or purview of the scanban tool itself.
+This page covers the methods you may configure on your system to help scanban work better, but that are outside of the scope or purview of the scanban tool itself.  It is highly recommended that you install the `ipset` package on your system and use it.  This makes banning large amounts of IPs more efficient for the firewall.
 
 ## Tarpitting
 
@@ -35,7 +35,7 @@ tarpit = "ip set add scanban $ip"
 untarpit = "ip set del scanban $ip"
 ```
 
-## Normal blocking
+## Normal blocking using IP Set
 
 We can use just normal blocking instead of a tarpit using ipset to be more efficient:
 
