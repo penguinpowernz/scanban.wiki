@@ -4,6 +4,7 @@ This allows to block scan bots that try to exploit your HTTP endpoints.  You cou
 files = [
   "/var/log/nginx/access.log",
   "/var/log/apache/access.log",
+  "docker://myrailsapp"
 ]
 
 # ban clear secret file access
@@ -14,7 +15,9 @@ patterns = [
   "/autodiscover/autodiscover.json\\?@zdi/Powershell",
   "XDEBUG_SESSION_START=phpstorm",
   "/\\.git/",
-  "/\\.env\" for",
+  "/\\.env",
+  "/aaa9",
+  "/aab9",
 ]
 
 # ban bots scanning for open admin systems
@@ -22,8 +25,12 @@ patterns = [
 threshold = 0
 bantime = 24
 patterns = [
+  "/\+CSCOE\+/",
+  "/remote/login",
   "/kube-system/daemonsets/",
   "/api/sonicos/auth",
+  "/Portal/",
+  "/RDWeb/",
   "/dana-na/",
   "/geoserver/",
   "/phpMyAdmin/",
