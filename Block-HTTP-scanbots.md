@@ -33,7 +33,7 @@ patterns = [
 ```
 
 
-## Nginx logs
+## Nginx access logs
 
 Look at these guys trying to access non-existent PHP files:
 ```
@@ -49,4 +49,27 @@ Look at these guys trying to access non-existent PHP files:
 52.169.143.120 - - [22/Jun/2025:22:30:26 +0000] "GET /wp-admin/index.php HTTP/1.1" 301 194 "-" "-"
 52.169.143.120 - - [22/Jun/2025:22:30:27 +0000] "GET /wp-admin/index.php HTTP/1.1" 404 738 "-" "-"
 52.169.143.120 - - [22/Jun/2025:22:30:27 +0000] "GET /autoload_classmap.php?p= HTTP/1.1" 301 194 "-" "-"
+```
+
+## Rails logs
+
+In the rails logs too, eating up my server resources. 
+
+```
+I, [2025-06-22T22:30:34.224334 #282]  INFO -- : [ba1d1196-ddb1-412f-88c4-db052ae2c4fc] Started GET "/default.php" for 52.169.143.120 at 2025-06-22 22:30:34 +0000
+I, [2025-06-22T22:30:34.869578 #215]  INFO -- : [419f90eb-6daa-4f70-a713-2692a613cb43] Started GET "/wp-includes/assets/index.php" for 52.169.143.120 at 2025-06-22 22:30:34 +0000
+I, [2025-06-22T22:30:35.514046 #168]  INFO -- : [e9a2ecac-584b-4ed3-8753-706bc984a632] Started GET "/classwithtostring.php" for 52.169.143.120 at 2025-06-22 22:30:35 +0000
+I, [2025-06-22T22:30:36.154574 #215]  INFO -- : [ab409a1f-3395-441e-aa9d-103550266272] Started GET "/about.php" for 52.169.143.120 at 2025-06-22 22:30:36 +0000
+I, [2025-06-22T22:30:36.797085 #168]  INFO -- : [c2ae28a9-848f-4970-9cec-6423d79561f8] Started GET "/about/function.php" for 52.169.143.120 at 2025-06-22 22:30:36 +0000
+I, [2025-06-22T22:30:37.447919 #215]  INFO -- : [fb85aa01-b710-48d9-b5a6-23efbc727ad8] Started GET "/dropdown.php?p=?p=" for 52.169.143.120 at 2025-06-22 22:30:37 +0000
+I, [2025-06-22T22:30:38.102555 #215]  INFO -- : [3d68e85d-b271-4c79-98c3-120396b6d8d2] Started GET "/fm.php" for 52.169.143.120 at 2025-06-22 22:30:38 +0000
+```
+
+## Apache logs
+
+```
+148.153.56.58 - - [22/Jun/2025:17:12:32 +0000] "GET /XTLd HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
+148.153.56.58 - - [22/Jun/2025:17:12:34 +0000] "GET /4x9x HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
+148.153.56.58 - - [22/Jun/2025:17:12:35 +0000] "GET /aab8 HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
+148.153.56.58 - - [22/Jun/2025:17:12:35 +0000] "GET /aab9 HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
 ```
