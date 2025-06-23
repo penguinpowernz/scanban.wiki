@@ -4,7 +4,7 @@ This page covers the methods you may configure on your system to help scanban wo
 
 Taken from: https://gist.github.com/flaviovs/103a0dbf62c67ff371ff75fc62fdded3 so please see that for a more complete explanation.
 
-Iptables(8) TARPIT is a useful security mechanism that can slow down or stop attacks on a network. If everyone used TARPIT to block attackers, in theory their resources would be exhausted as their connection attempts would be delayed, which would discouraged people from attempting unauthorized access.
+> Iptables(8) TARPIT is a useful security mechanism that can slow down or stop attacks on a network. If everyone used TARPIT to block attackers, in theory their resources would be exhausted as their connection attempts would be delayed, which would discouraged people from attempting unauthorized access.
 
 These are the steps you would take to setup the tarpit marking:
 
