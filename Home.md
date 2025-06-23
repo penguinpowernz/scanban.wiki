@@ -9,3 +9,8 @@ This wiki is a work in progress but I strongly believe in including batteries wi
 - [[Block HTTP scanbots]]
 - [[Use UFW logs as a tripwire]]
 - [[Block SSH brute forcers]]
+
+## Extending
+
+- [[Bring your own un/ban tool using TCP]]
+- [[Bring your own un/ban tool using UDS]]
