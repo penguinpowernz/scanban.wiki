@@ -7,7 +7,7 @@ files = [
 ]
 
 [[rules]]
-threshold = 1
+threshold = 0 # immediate ban
 bantime = 24
 patterns = [
   "\\.php\" for",
@@ -72,4 +72,19 @@ I, [2025-06-22T22:30:38.102555 #215]  INFO -- : [3d68e85d-b271-4c79-98c3-120396b
 148.153.56.58 - - [22/Jun/2025:17:12:34 +0000] "GET /4x9x HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
 148.153.56.58 - - [22/Jun/2025:17:12:35 +0000] "GET /aab8 HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
 148.153.56.58 - - [22/Jun/2025:17:12:35 +0000] "GET /aab9 HTTP/1.1" 404 8333 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.9; rv:32.0) Gecko/20100101 Firefox/32.0"
+185.190.24.24 - - [21/Jun/2025:08:46:04 +0000] "GET /remote/login HTTP/1.1" 404 8517 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.203"
+185.190.24.24 - - [21/Jun/2025:08:46:05 +0000] "GET /login HTTP/1.1" 404 718 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.203"
+5.181.86.95 - - [21/Jun/2025:10:30:16 +0000] "GET /+CSCOE+/logon.html HTTP/1.1" 404 8522 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.203"
+5.181.86.95 - - [21/Jun/2025:14:18:30 +0000] "POST /global-protect/login.esp HTTP/1.1" 404 8526 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.203"
+5.181.86.95 - - [21/Jun/2025:19:58:10 +0000] "GET /vpn/index.html HTTP/1.1" 404 8517 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/115.0.0.0 Safari/537.36 Edg/115.0.1901.203"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /HNAP1 HTTP/1.1" 404 8728 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /pools/default/buckets HTTP/1.1" 404 8744 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /favicon.ico HTTP/1.1" 404 8728 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /server-status HTTP/1.1" 403 8743 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /login.php HTTP/1.1" 404 8728 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /owa/ HTTP/1.1" 404 8728 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /pools HTTP/1.1" 404 8728 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /dniapi/userInfos HTTP/1.1" 404 8744 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /owa/ HTTP/1.1" 404 8728 "-" "curl/7.54.0"
+104.156.155.31 - - [21/Jun/2025:20:58:54 +0000] "GET /api/v2/about HTTP/1.1" 404 8728 "-" "curl/7.54.0"
 ```
