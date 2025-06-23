@@ -1,4 +1,4 @@
-This allows to block scan bots that try to exploit your HTTP endpoints.  You could copy this code and paste it into `/etc/scanban.d/http.toml`.  Note that you could drop the 
+This allows to block scan bots that try to exploit your HTTP endpoints.  You could copy this code and paste it into `/etc/scanban.d/http.toml`.  Note that you could 
 
 ```toml
 files = [
@@ -6,30 +6,65 @@ files = [
   "/var/log/apache/access.log",
 ]
 
+# ban clear secret file access
 [[rules]]
 threshold = 0 # immediate ban
 bantime = 24
 patterns = [
-  "\\.php\" for",
-  "\\.pl\" for",
-  "\\.aspx\" for",
-  "\\.cgi\" for",
-  "XDEBUG_SESSION_START=phpstorm",
-  "/cgi-bin/",
-  "/phpMyAdmin/",
-  "/webfig/",
-  "/wp-admin/",
-  "/wp-includes/",
-  "/wordpress",
-  "/boaform/",
-  "/kube-system/daemonsets/",
   "/autodiscover/autodiscover.json\\?@zdi/Powershell",
-  "/kube-system/daemonsets/",
-  "/api/sonicos/auth",
-  "/dana-na/",
+  "XDEBUG_SESSION_START=phpstorm",
   "/\\.git/",
   "/\\.env\" for",
 ]
+
+# ban bots scanning for open admin systems
+[[rules]]
+threshold = 0
+bantime = 24
+patterns = [
+  "/kube-system/daemonsets/",
+  "/api/sonicos/auth",
+  "/dana-na/",
+  "/geoserver/",
+  "/phpMyAdmin/",
+  "/webfig/",
+  "/boaform/",
+  "/kube-system/daemonsets/",
+  "/owa/",
+]
+
+# ban specific file extensions if you don't serve those
+[[rules]]
+threshold = 0
+bantime = 24
+patterns = [
+  "\\.php",
+  "\\.pl",
+  "\\.aspx",
+  "\\.cgi",
+  "/cgi-bin/",
+  "/\\?=PHP",
+]
+
+# ban attempts to access wordpress if you don't use wordpress
+[[rules]]
+threshold = 0
+bantime = 24
+patterns = [
+  "/wp-admin/",
+  "/wp-includes/",
+  "/wordpress",
+]
+
+# ban scanners that would dox you
+[[rules]]
+threshold = 0
+bantime = 24
+patterns = [
+  "CensysInspect",
+  "Expanse, a Palo Alto Networks company",
+]
+
 ```
 
 
